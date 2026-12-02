@@ -194,10 +194,6 @@ java -jar target/attendance-system-1.0.0.jar
 
 ---
 
-## License
-
-MIT License，详见 [LICENSE](LICENSE)。
-
 <!-- project-chart:start -->
 
 ## Project Composition
@@ -206,3 +202,8 @@ MIT License，详见 [LICENSE](LICENSE)。
 
 <sub>52 files by type · snapshot 2026-12-02</sub>
 <!-- project-chart:end -->
+
+## License
+
+MIT License，详见 [LICENSE](LICENSE)。
+
