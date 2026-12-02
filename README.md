@@ -197,3 +197,12 @@ java -jar target/attendance-system-1.0.0.jar
 ## License
 
 MIT License，详见 [LICENSE](LICENSE)。
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/attendance-system" width="100%"></a>
+
+<sub>52 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
